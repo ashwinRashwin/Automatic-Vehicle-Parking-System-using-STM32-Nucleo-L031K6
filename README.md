@@ -329,7 +329,10 @@ int main(void)
 ```
 
 ## Circuit Connections
-<img width="1600" height="763" alt="image" src="https://github.com/user-attachments/assets/4f0f73d8-d9c1-40be-8883-88fddb60cdb7" />
+<img width="632" height="572" alt="Screenshot 2026-12-09 110702" src="https://github.com/user-attachments/assets/aea52fab-b5b9-4dfe-8546-ee21550eca44" />
+
+## Output
+<img width="646" height="621" alt="image" src="https://github.com/user-attachments/assets/c743cbb5-f38b-4335-bc20-f2afbf7b0fb6" />
 
 
 ### Slot 1 Pushbutton
