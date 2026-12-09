@@ -333,6 +333,7 @@ int main(void)
 
 ## Output
 
+<img width="406" height="366" alt="image" src="https://github.com/user-attachments/assets/5ad955a9-fb14-4707-8a09-24ccb9330aaf" />
 
 ### Slot 1 Pushbutton
 
